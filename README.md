@@ -1,80 +1,63 @@
-# Letter Honeycomb Game 🎮
+<div align="center">
 
-A strategic quiz competition game inspired by the Arabic TV show "Huroof" hosted by the late Majed Al-Shebl. Teams compete to answer trivia questions while forming lines on a honeycomb board.
+# Letter Honeycomb
 
-## 🔗 Quick Links
+**A two-team quiz game played on a honeycomb board, inspired by the Arabic TV show "Huroof".**
 
-- 🎮 **[Play Online](https://abdullatif-kh.github.io/letter-honeycomb-game/)**
-- 💻 **[Source Code](https://github.com/Abdullatif-kh/letter-honeycomb-game)**
+Arabic and English letters, light and dark themes, and it runs in any browser.
 
-## 🎯 How to Play
+[**Play online**](https://abdullatif-kh.github.io/letter-honeycomb-game/)
 
-### 🎲 Game Setup
-1. 🎤 Quiz master selects a random letter using the game interface
-2. ❓ Quiz master asks a trivia question where the answer starts with that letter
-3. 🏁 Teams compete to answer correctly
+<img src="docs/screenshots/01-board.png" alt="The honeycomb board" width="100%">
 
-### 📋 Rules
-- 🟥 **Red Team Goal**: Form a vertical line
-- 🟩 **Green Team Goal**: Form a horizontal line
-- ⏰ **Answer Time**: 3 seconds for first team, 10 seconds for second team
-- 🏆 **Match Winner**: Best of 3 rounds
+</div>
 
-### 🔄 Competition Flow
-1. 🔔 First team to ring bell gets first chance to answer
-2. ✅ Correct answer → cell becomes team's color
-3. ❌ Wrong answer → question goes to opposing team
-4. 🎯 Winning team chooses next letter
-5. 🏁 First team to complete their line wins the round
+## How to play
 
-## ✨ Features
+1. The quiz master picks a letter with the random letter button.
+2. The quiz master asks a question whose answer starts with that letter.
+3. The first team to ring the bell gets the first chance to answer. A correct answer turns the cell into the team's color. A wrong answer passes the question to the other team.
+4. The team that wins a cell picks the next letter.
 
-- 🌍 **Bilingual Support**: Arabic and English letters
-- 🖱️ **Interactive Board**: Click cells to mark team progress
-- 🎲 **Random Letter Selection**: Fair letter picking system
-- 🌙 **Dark/Light Themes**: Comfortable viewing options
-- 📱 **Mobile Responsive**: Works on all devices
-- 🚀 **No Installation**: Runs directly in web browser
+| Team | Goal |
+|---|---|
+| Red | Connect a vertical line across the board |
+| Green | Connect a horizontal line across the board |
 
-## 🛠️ Technical Details
+Teams get 3 seconds to answer first and 10 seconds when the question passes to them. A match is the best of three rounds.
 
-- ⚡ **Technology**: HTML5, CSS3, JavaScript
-- 🌐 **Compatibility**: All modern browsers
-- 📋 **Requirements**: None - just open and play
-- 💾 **Storage**: Local browser storage for game state
+## Features
 
-## 🚀 Quick Start
+- Arabic and English letter sets
+- Click a cell to mark it for a team, with a random letter picker
+- Shuffle the letters or reset the board between rounds
+- Zoom controls to resize the board
+- Light and dark themes
+- Responsive layout that works on phones and tablets
+- Game state is saved in the browser, so a refresh will not lose your match
+- No installation and no dependencies
 
-### 👥 For Players
-1. 🌐 Open the [game link](https://abdullatif-kh.github.io/letter-honeycomb-game/)
-2. 🌍 Choose language (Arabic/English)
-3. 🎮 Start playing immediately
+## Run it locally
 
-### 👨‍💻 For Developers
 ```bash
 git clone https://github.com/Abdullatif-kh/letter-honeycomb-game.git
 cd letter-honeycomb-game
-open index.html
 ```
 
-## 🎪 Perfect For
+Then open `index.html` in a browser.
 
-- 👨‍👩‍👧‍👦 Family gatherings and celebrations
-- 🎓 Educational competitions
-- 🏢 Corporate team building
-- 📺 Quiz shows and events
+## Project layout
 
-## 🎮 Game Controls
+```
+├── index.html    Page structure
+├── script.js     Board logic, themes and language
+└── styles.css    Styling
+```
 
-- 🎨 **Color Buttons**: Mark team victories
-- 🎲 **Random Letter**: Select starting letter
-- 🔀 **Shuffle Letters**: Randomize board layout
-- 🗑️ **Reset**: Clear board for new round
-- 🌍 **Language Toggle**: Switch between Arabic/English
-- 🔍 **Zoom**: Adjust board size
+Plain HTML, CSS and JavaScript.
 
-## 👨‍💻 Credits
+## Credits
 
-**🎬 Inspired by**: "Huroof" TV show by Majed Al-Shebl  
-**💻 Developer**: Abdullatif Alkhanbashi  
-**📅 Year**: 2025  
+Inspired by the TV show "Huroof". This is an independent fan project and is not affiliated with the show.
+
+Built by [Abdullatif Alkhanbashi](https://github.com/Abdullatif-kh).
